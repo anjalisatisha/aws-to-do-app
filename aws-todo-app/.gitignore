@@ -1,0 +1,29 @@
+# Java
+target/
+*.class
+*.jar
+!backend/target/todo-api-1.0.0.jar
+
+# Node
+node_modules/
+frontend/dist/
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+terraform/tfplan
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
